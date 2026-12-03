@@ -1,6 +1,8 @@
 # Sunturtle drybox
 This repository contains CAD files for modifying the BoxTurtle AMS to use a Sunlu AMS heater
 
+![Three-quarter CAD render of the Sunturtle frame, showing the tailgate, lip seal, and aluminum extrusions](images/sunturtle-assembly.png)
+
 > **Note:** Sorry, no BOM is available at the moment.
 
 ## Required Parts
