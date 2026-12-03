@@ -8,7 +8,7 @@ This repository contains CAD files for modifying the BoxTurtle AMS to use a Sunl
 ## Required Parts
 In addition to the parts in this repository, you will need the following from the original BoxTurtle project:
 * **2x** Side skirts
-* **1x** Front skirt
+* **1x** Front skirt (OPTIONAL, if you don't want tailgate option, you can add one 360mm extrusion to the top front frame and use Front skirt as panel. From my experience filament feeding is possible but not exactly ergonomic.)
 
 ## 2020 Extrusion Requirements
 All 2020 extrusions must have a **4.2mm center bore** (for M5 tapping).
